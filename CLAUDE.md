@@ -12,7 +12,7 @@ Répondre en français. Interfaces **minimalistes, sans textes d'aide ni tutos**
 
 ## Interface
 
-Principaux (±) · Spare (±) · Lieux (une salle par ligne, numéros « 1. » retirés) · Calculer · PDF. À côté de chaque salle : « scan » (en gras) ou « scanzone ».
+Principaux (±) · Spare (±) · Lieux (une salle par ligne, numéros « 1. » retirés) · Calculer · PDF. À côté de chaque salle : « scan », « scan ville » (en gras) ou « scanzone ».
 Résultat par bloc : plage de dates, canaux principaux en gros, une salle par ligne, spare (et à partir de quelle salle ils changent). En orange : dates impossibles (avec canaux libres) ou sans spare. En rouge : salles introuvables / absentes de la base.
 
 ## Règles de calcul
@@ -31,7 +31,7 @@ Résultat par bloc : plage de dates, canaux principaux en gros, une salle par li
 
 **Workbench — retiré de la page publique le 11/12/2026** (doute sur le droit de redistribuer des données tirées du logiciel Shure). Les relevés (Wireless Workbench 7.9.0, base hors ligne, rayon 50 km, 29/11/2026 ; trou à Toulouse) restent dans la version privée de Pierre : artifact Claude https://claude.ai/artifact/B5sHVf9KCkx5bf2rfqbqnT (avec le sélecteur Scanzone | Workbench) et dossier local `~/Desktop/Code/Canaux TV privé/` (page, `venues.json` avec `w`, Excel Workbench). Ne jamais remettre de données Workbench dans ce dépôt public.
 
-**Scans perso de Pierre** — `data/scans_pics.json` (pic en dBm par canal, depuis ses fichiers .sdb3 Workbench). **Depuis le 11/12/2026, le scan est prioritaire** : pour une salle qui a un scan (21 scans dont la salle est sûre → 19 salles, champ `k`), seuls les canaux > −80 dBm au scan sont exclus, Scanzone ne compte plus, quel que soit l'âge du scan (les émetteurs TV bougent très peu). Les autres salles suivent Scanzone. Dans le résultat (page et PDF), chaque salle porte sa source : « scan » (en gras) ou « scanzone ».
+**Scans perso de Pierre** — `data/scans_pics.json` (pic en dBm par canal, depuis ses fichiers .sdb3 Workbench). **Depuis le 11/12/2026, le scan est prioritaire** : pour une salle qui a un scan (21 scans dont la salle est sûre → 19 salles, champ `k`), seuls les canaux > −80 dBm au scan sont exclus, Scanzone ne compte plus, quel que soit l'âge du scan (les émetteurs TV bougent très peu). **Scan ville** (`k` = 2) : une salle sans scan propre prend les scans de sa ville (ville reconnue dans le champ `c` : lyon, metz, nancy, marseille, bordeaux…), en bloquant un canal dès qu'un seul scan de la ville le voit > −80 dBm. Ça rend utiles les 12 scans dont la salle exacte est inconnue (Metz, Nancy 2026, Le Havre, Clermont 2026, Évry, Alençon, Marseille, Angers, Vannes, Laval, Le Mans, Tours). Les autres salles suivent Scanzone. Dans le résultat (page et PDF), chaque salle porte sa source : « scan », « scan ville » (en gras) ou « scanzone ».
 
 ## Validation (33 scans, canaux 21–40, occupé = pic > −85 dBm)
 
@@ -48,7 +48,7 @@ Résultat par bloc : plage de dates, canaux principaux en gros, une salle par li
 
 ## Données (`data/`)
 
-- `venues.json` : base embarquée dans la page. Par salle : `n` nom, `c` ville + alias de recherche, `x` type (zenith/arena/smac/ville), `s` canaux exclus Scanzone (21–40, ≥140), `m` exclus par les scans perso, `k` = 1 si la salle a un scan (alors seul `m` compte).
+- `venues.json` : base embarquée dans la page. Par salle : `n` nom, `c` ville + alias de recherche, `x` type (zenith/arena/smac/ville), `s` canaux exclus Scanzone (21–40, ≥140), `m` exclus par les scans perso, `k` = 1 si la salle a son propre scan, 2 si elle prend les scans de sa ville (dans les deux cas seul `m` compte).
 - `Base canaux TV Scanzone.xlsx` : onglets Zéniths, SMAC, Arenas, Mode d'emploi, X = canal exclu, canaux 21–48.
 - `smac.tsv` : 96 SMAC de métropole (liste Ministère de la Culture, data.gouv.fr, maj 27/08/2025) : type L/C, nom, adresse, CP, ville, lat, lon. Kabardock (Réunion) exclu.
 - `arena.tsv` : 27 arenas (liste faite par Claude, positions approximatives).
