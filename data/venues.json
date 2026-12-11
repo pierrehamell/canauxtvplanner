@@ -1,0 +1,1886 @@
+[
+{
+"n": "Zénith Paris La Villette",
+"c": "Paris",
+"x": "zenith",
+"s": [
+24,
+25,
+28,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "Zénith Sud",
+"c": "Montpellier",
+"x": "zenith",
+"s": [
+31,
+40
+],
+"m": []
+},
+{
+"n": "Zénith Oméga",
+"c": "Toulon",
+"x": "zenith",
+"s": [
+22,
+23,
+25,
+26,
+27,
+29,
+35,
+38
+],
+"m": []
+},
+{
+"n": "Zénith de Pau",
+"c": "Pau",
+"x": "zenith",
+"s": [],
+"m": []
+},
+{
+"n": "Zénith de Nancy",
+"c": "Nancy",
+"x": "zenith",
+"s": [
+21,
+22,
+26,
+27,
+28,
+29,
+31,
+33,
+34,
+36
+],
+"m": [],
+"k": 1
+},
+{
+"n": "Zénith de Caen",
+"c": "Caen",
+"x": "zenith",
+"s": [
+25,
+28,
+29
+],
+"m": [
+22,
+25,
+28,
+29
+],
+"k": 1
+},
+{
+"n": "Zénith de Lille",
+"c": "Lille",
+"x": "zenith",
+"s": [
+21,
+24,
+29,
+36,
+40
+],
+"m": [
+26,
+36
+],
+"k": 1
+},
+{
+"n": "Zénith d'Orléans",
+"c": "Orléans",
+"x": "zenith",
+"s": [
+39
+],
+"m": []
+},
+{
+"n": "Zénith de Toulouse",
+"c": "Toulouse",
+"x": "zenith",
+"s": [
+25,
+27,
+34,
+36,
+38
+],
+"m": []
+},
+{
+"n": "Zénith de Rouen",
+"c": "Rouen",
+"x": "zenith",
+"s": [
+23,
+26,
+33,
+36,
+37
+],
+"m": [
+22,
+23,
+26
+],
+"k": 1
+},
+{
+"n": "Zénith d'Auvergne",
+"c": "Clermont-Ferrand Cournon",
+"x": "zenith",
+"s": [
+25,
+28,
+29,
+30
+],
+"m": [],
+"k": 1
+},
+{
+"n": "Zénith de Dijon",
+"c": "Dijon",
+"x": "zenith",
+"s": [
+21,
+29,
+33,
+37,
+39
+],
+"m": []
+},
+{
+"n": "Zénith de Nantes",
+"c": "Nantes Saint-Herblain",
+"x": "zenith",
+"s": [
+23,
+29,
+32,
+35,
+38
+],
+"m": [],
+"k": 1
+},
+{
+"n": "Zénith de Limoges",
+"c": "Limoges",
+"x": "zenith",
+"s": [
+26,
+29,
+34
+],
+"m": [],
+"k": 1
+},
+{
+"n": "Zénith de Strasbourg",
+"c": "Strasbourg Eckbolsheim",
+"x": "zenith",
+"s": [
+21,
+22,
+23,
+24,
+25,
+26,
+27,
+28,
+29,
+30,
+33,
+34,
+35,
+36,
+37,
+39,
+40
+],
+"m": []
+},
+{
+"n": "Zénith d'Amiens",
+"c": "Amiens",
+"x": "zenith",
+"s": [
+21,
+24,
+25,
+28,
+29,
+35,
+37,
+39
+],
+"m": [],
+"k": 1
+},
+{
+"n": "Zénith de Saint-Étienne",
+"c": "Saint-Étienne",
+"x": "zenith",
+"s": [
+23,
+38,
+40
+],
+"m": [],
+"k": 1
+},
+{
+"n": "Galaxie",
+"c": "Amnéville Metz",
+"x": "zenith",
+"s": [
+21,
+22,
+23,
+24,
+25,
+27,
+29,
+30,
+31,
+35,
+36,
+37,
+39,
+40
+],
+"m": [
+31
+],
+"k": 1
+},
+{
+"n": "Le Cabaret Aléatoire",
+"c": "Marseille",
+"x": "smac",
+"s": [
+23,
+26,
+27,
+29,
+35,
+38
+],
+"m": []
+},
+{
+"n": "Le Forum",
+"c": "Vauréal",
+"x": "smac",
+"s": [
+25,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "Deux pièces cuisine",
+"c": "Le Blanc-Mesnil",
+"x": "smac",
+"s": [
+24,
+25,
+28,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "L'Ampli",
+"c": "Billère",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "File 7",
+"c": "Magny-Le-Hongre",
+"x": "smac",
+"s": [
+25,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "Le Big Band Café",
+"c": "Hérouville-Saint-Clair",
+"x": "smac",
+"s": [
+25,
+28,
+29
+],
+"m": []
+},
+{
+"n": "Le Petit Faucheux",
+"c": "Tours",
+"x": "smac",
+"s": [
+23,
+24,
+26,
+27,
+29,
+36,
+37
+],
+"m": []
+},
+{
+"n": "La Sirène",
+"c": "La Rochelle",
+"x": "smac",
+"s": [
+21,
+24,
+28,
+34,
+35
+],
+"m": []
+},
+{
+"n": "L'Empreinte",
+"c": "Savigny-Le-Temple",
+"x": "smac",
+"s": [
+25,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "Fuzz'Yon",
+"c": "La Roche-Sur-Yon",
+"x": "smac",
+"s": [
+23,
+29,
+32
+],
+"m": []
+},
+{
+"n": "L'Usine à chapeau",
+"c": "Rambouillet",
+"x": "smac",
+"s": [
+25,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "Les Docks",
+"c": "Cahors",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "Des lendemains qui chantent",
+"c": "Tulle",
+"x": "smac",
+"s": [
+29,
+34
+],
+"m": []
+},
+{
+"n": "Le Noumatrouff",
+"c": "Mulhouse",
+"x": "smac",
+"s": [
+21,
+24,
+27,
+28,
+29,
+33,
+35,
+36,
+37,
+39
+],
+"m": []
+},
+{
+"n": "Le Tétris",
+"c": "Le Havre",
+"x": "smac",
+"s": [
+32
+],
+"m": []
+},
+{
+"n": "Le Moloco / La Poudrière (Montbéliard-Belfort)",
+"c": "Audincourt",
+"x": "smac",
+"s": [
+21,
+23,
+24,
+26,
+27,
+37
+],
+"m": []
+},
+{
+"n": "Le Bikini",
+"c": "Ramonville-Saint-Agne",
+"x": "smac",
+"s": [
+25,
+27,
+34,
+36,
+38
+],
+"m": []
+},
+{
+"n": "L'Astrolabe",
+"c": "Orléans",
+"x": "smac",
+"s": [
+39
+],
+"m": []
+},
+{
+"n": "La Cartonnerie",
+"c": "Reims",
+"x": "smac",
+"s": [
+25,
+29,
+35,
+36,
+39,
+40
+],
+"m": [
+36,
+40
+],
+"k": 1
+},
+{
+"n": "Rocksane / Le Sans Réserve / IMR (Dordogne)",
+"c": "Bergerac / Périgueux",
+"x": "smac",
+"s": [
+28,
+29,
+31,
+33,
+34,
+35
+],
+"m": []
+},
+{
+"n": "La Belle Électrique",
+"c": "Grenoble",
+"x": "smac",
+"s": [
+21,
+22,
+23,
+25,
+28,
+37,
+40
+],
+"m": []
+},
+{
+"n": "Le Jardin Moderne",
+"c": "Rennes",
+"x": "smac",
+"s": [
+21,
+24,
+36,
+40
+],
+"m": []
+},
+{
+"n": "Le Moulin de Brainans",
+"c": "Brainans",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "CAMJI",
+"c": "Niort",
+"x": "smac",
+"s": [
+25,
+27,
+36,
+40
+],
+"m": []
+},
+{
+"n": "L'Autre Canal",
+"c": "Nancy",
+"x": "smac",
+"s": [
+21,
+22,
+26,
+27,
+28,
+29,
+31,
+33,
+34,
+36
+],
+"m": []
+},
+{
+"n": "Run Ar Puns",
+"c": "Châteaulin",
+"x": "smac",
+"s": [
+34,
+35,
+39
+],
+"m": []
+},
+{
+"n": "Victoire 2",
+"c": "Saint-Jean-De-Védas",
+"x": "smac",
+"s": [
+31,
+40
+],
+"m": []
+},
+{
+"n": "Le Rio Grande",
+"c": "Montauban",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "La Laiterie",
+"c": "Strasbourg",
+"x": "smac",
+"s": [
+21,
+22,
+23,
+24,
+25,
+26,
+27,
+28,
+29,
+30,
+33,
+34,
+35,
+36,
+37,
+39,
+40
+],
+"m": []
+},
+{
+"n": "La BAM / Les Trinitaires",
+"c": "Metz",
+"x": "smac",
+"s": [
+21,
+22,
+24,
+27,
+28,
+29,
+30,
+31,
+33,
+34,
+35,
+36,
+37,
+39
+],
+"m": []
+},
+{
+"n": "L'Affranchi",
+"c": "Marseille",
+"x": "smac",
+"s": [
+23,
+26,
+27,
+29,
+35,
+38
+],
+"m": []
+},
+{
+"n": "L'Aéronef",
+"c": "Lille",
+"x": "smac",
+"s": [
+21,
+24,
+29,
+36,
+40
+],
+"m": []
+},
+{
+"n": "Tandem",
+"c": "Toulon",
+"x": "smac",
+"s": [
+22,
+23,
+25,
+26,
+27,
+29,
+35,
+38
+],
+"m": []
+},
+{
+"n": "MJC du Verdunois",
+"c": "Belleville-Sur-Meuse",
+"x": "smac",
+"s": [
+21,
+22,
+25,
+27,
+29,
+31,
+33,
+36,
+39
+],
+"m": []
+},
+{
+"n": "Le Chato d'O",
+"c": "Blois",
+"x": "smac",
+"s": [
+23,
+24,
+29,
+37
+],
+"m": []
+},
+{
+"n": "Rock & Chanson",
+"c": "Talence",
+"x": "smac",
+"s": [
+23,
+26,
+30,
+37,
+39
+],
+"m": []
+},
+{
+"n": "Le Silex",
+"c": "Auxerre",
+"x": "smac",
+"s": [
+21,
+23,
+24,
+25,
+29,
+31
+],
+"m": [
+32
+],
+"k": 1
+},
+{
+"n": "L'ATM",
+"c": "Rennes",
+"x": "smac",
+"s": [
+21,
+24,
+36,
+40
+],
+"m": []
+},
+{
+"n": "La Gare",
+"c": "Maubec",
+"x": "smac",
+"s": [
+23,
+26,
+27,
+29,
+35,
+36,
+38,
+39
+],
+"m": []
+},
+{
+"n": "Le Krakatoa",
+"c": "Mérignac",
+"x": "smac",
+"s": [
+23,
+26,
+30,
+37,
+39
+],
+"m": []
+},
+{
+"n": "Le Triton",
+"c": "Les Lilas",
+"x": "smac",
+"s": [
+24,
+25,
+28,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "Espace Michel Berger",
+"c": "Sannois",
+"x": "smac",
+"s": [
+24,
+25,
+28,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "Le Florida",
+"c": "Agen",
+"x": "smac",
+"s": [
+25,
+34,
+40
+],
+"m": []
+},
+{
+"n": "Le Rocher de Palmer",
+"c": "Cenon",
+"x": "smac",
+"s": [
+23,
+26,
+30,
+37,
+39
+],
+"m": [],
+"k": 1
+},
+{
+"n": "La Vapeur",
+"c": "Dijon",
+"x": "smac",
+"s": [
+21,
+29,
+33,
+37,
+39
+],
+"m": []
+},
+{
+"n": "Les Abattoirs",
+"c": "Bourgoin-Jallieu",
+"x": "smac",
+"s": [
+23,
+40
+],
+"m": []
+},
+{
+"n": "Espace Julien",
+"c": "Marseille",
+"x": "smac",
+"s": [
+23,
+26,
+27,
+29,
+35,
+38
+],
+"m": []
+},
+{
+"n": "Café Music / LMA (Landes)",
+"c": "Mont-De-Marsan / Saint-Vincent-De-Tyrosse",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "Jazzdor",
+"c": "Strasbourg",
+"x": "smac",
+"s": [
+21,
+22,
+23,
+24,
+25,
+26,
+27,
+28,
+29,
+30,
+33,
+34,
+35,
+36,
+37,
+39,
+40
+],
+"m": []
+},
+{
+"n": "Le Grand Mix",
+"c": "Tourcoing",
+"x": "smac",
+"s": [
+21,
+24,
+29,
+36,
+40
+],
+"m": []
+},
+{
+"n": "Le 109",
+"c": "Montluçon",
+"x": "smac",
+"s": [
+26,
+28,
+29,
+30
+],
+"m": []
+},
+{
+"n": "Le Plan",
+"c": "Évry",
+"x": "smac",
+"s": [
+24,
+25,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "L'Orange Bleue",
+"c": "Vitry-Le-François",
+"x": "smac",
+"s": [
+25,
+29,
+36,
+40
+],
+"m": []
+},
+{
+"n": "La Gespe",
+"c": "Tarbes",
+"x": "smac",
+"s": [
+21,
+27,
+34,
+36,
+38
+],
+"m": []
+},
+{
+"n": "Le VIP",
+"c": "Saint-Nazaire",
+"x": "smac",
+"s": [
+23,
+29,
+32
+],
+"m": []
+},
+{
+"n": "L'Abordage",
+"c": "Évreux",
+"x": "smac",
+"s": [
+23,
+26,
+33,
+36,
+37
+],
+"m": []
+},
+{
+"n": "Le Pannonica",
+"c": "Nantes",
+"x": "smac",
+"s": [
+23,
+29,
+32,
+35,
+38
+],
+"m": []
+},
+{
+"n": "La Clef",
+"c": "Saint-Germain-En-Laye",
+"x": "smac",
+"s": [
+24,
+25,
+28,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "La Coopérative de Mai",
+"c": "Clermont-Ferrand",
+"x": "smac",
+"s": [
+25,
+28,
+29,
+30
+],
+"m": []
+},
+{
+"n": "Les Passagers du Zinc",
+"c": "Avignon",
+"x": "smac",
+"s": [
+23,
+26,
+27,
+29,
+35,
+36,
+38,
+39
+],
+"m": []
+},
+{
+"n": "Le Normandy",
+"c": "Saint-Lô",
+"x": "smac",
+"s": [
+25,
+28,
+29
+],
+"m": []
+},
+{
+"n": "Echonova",
+"c": "Saint-Avé",
+"x": "smac",
+"s": [
+22,
+25,
+28,
+33
+],
+"m": []
+},
+{
+"n": "Lo Bolegason",
+"c": "Castres",
+"x": "smac",
+"s": [
+31,
+32
+],
+"m": []
+},
+{
+"n": "La Manutention",
+"c": "Avignon",
+"x": "smac",
+"s": [
+36,
+39
+],
+"m": []
+},
+{
+"n": "Théâtre Barbey",
+"c": "Bordeaux",
+"x": "smac",
+"s": [
+23,
+26,
+30,
+37,
+39
+],
+"m": []
+},
+{
+"n": "La Tannerie",
+"c": "Bourg-En-Bresse",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "Le Gueulard Plus",
+"c": "Nilvange",
+"x": "smac",
+"s": [
+21,
+22,
+23,
+24,
+25,
+27,
+29,
+30,
+31,
+35,
+36,
+37,
+39,
+40
+],
+"m": []
+},
+{
+"n": "La Luciole",
+"c": "Alençon",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "Le Temps Machine",
+"c": "Joué-Lès-Tours",
+"x": "smac",
+"s": [
+23,
+24,
+26,
+27,
+29,
+36,
+37
+],
+"m": []
+},
+{
+"n": "Le Carré Bleu",
+"c": "Poitiers",
+"x": "smac",
+"s": [
+25,
+27,
+28,
+30,
+36,
+38,
+40
+],
+"m": []
+},
+{
+"n": "L'Antipode",
+"c": "Rennes",
+"x": "smac",
+"s": [
+21,
+24,
+36,
+40
+],
+"m": []
+},
+{
+"n": "La Nef",
+"c": "Angoulême",
+"x": "smac",
+"s": [
+25,
+27,
+29,
+34,
+36,
+40
+],
+"m": []
+},
+{
+"n": "Les Bains Douches",
+"c": "Lignières",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "Le Moulin",
+"c": "Marseille",
+"x": "smac",
+"s": [
+23,
+26,
+27,
+29,
+35,
+38
+],
+"m": []
+},
+{
+"n": "Paloma",
+"c": "Nîmes",
+"x": "smac",
+"s": [
+40
+],
+"m": []
+},
+{
+"n": "Echo System",
+"c": "Scey-Sur-Saône",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "Le Confort Moderne",
+"c": "Poitiers",
+"x": "smac",
+"s": [
+25,
+27,
+28,
+30,
+36,
+38,
+40
+],
+"m": []
+},
+{
+"n": "La Grange à Musique",
+"c": "Creil",
+"x": "smac",
+"s": [
+25,
+30,
+31,
+32,
+35,
+37
+],
+"m": []
+},
+{
+"n": "Le Manège / MAPL",
+"c": "Lorient",
+"x": "smac",
+"s": [
+22,
+25,
+28,
+33,
+34,
+35,
+39
+],
+"m": []
+},
+{
+"n": "Le Cargö",
+"c": "Caen",
+"x": "smac",
+"s": [
+25,
+28,
+29
+],
+"m": []
+},
+{
+"n": "La Lune des Pirates",
+"c": "Amiens",
+"x": "smac",
+"s": [
+21,
+24,
+25,
+28,
+29,
+35,
+37,
+39
+],
+"m": []
+},
+{
+"n": "Le Fil",
+"c": "Saint-Étienne",
+"x": "smac",
+"s": [
+23,
+38,
+40
+],
+"m": []
+},
+{
+"n": "La Rodia",
+"c": "Besançon",
+"x": "smac",
+"s": [
+23,
+26
+],
+"m": []
+},
+{
+"n": "Stereolux",
+"c": "Nantes",
+"x": "smac",
+"s": [
+23,
+29,
+32,
+35,
+38
+],
+"m": []
+},
+{
+"n": "SMAC Ardèche (La Presqu'île / Cavajazz)",
+"c": "Annonay",
+"x": "smac",
+"s": [
+23,
+40
+],
+"m": []
+},
+{
+"n": "CC Paul Bailliart",
+"c": "Massy",
+"x": "smac",
+"s": [
+24,
+25,
+28,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "Penn Ar Jazz",
+"c": "Brest",
+"x": "smac",
+"s": [
+34,
+35,
+39
+],
+"m": []
+},
+{
+"n": "La Citrouille",
+"c": "Saint-Brieuc",
+"x": "smac",
+"s": [
+21,
+24,
+31,
+34,
+35,
+36,
+39,
+40
+],
+"m": []
+},
+{
+"n": "Le 6PAR4",
+"c": "Laval",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "La Cave à Musique",
+"c": "Mâcon",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "Le Brise Glace",
+"c": "Annecy",
+"x": "smac",
+"s": [
+21,
+24,
+28,
+39
+],
+"m": []
+},
+{
+"n": "Le Chabada",
+"c": "Angers",
+"x": "smac",
+"s": [],
+"m": []
+},
+{
+"n": "L'Ouvre-Boîte",
+"c": "Beauvais",
+"x": "smac",
+"s": [
+25,
+28,
+31,
+35,
+37,
+39
+],
+"m": []
+},
+{
+"n": "S2M : L'Épicerie Moderne / Le Périscope / Le Marché Gare / Bizarre !",
+"c": "Feyzin / Lyon / Vénissieux",
+"x": "smac",
+"s": [
+23,
+36,
+40
+],
+"m": []
+},
+{
+"n": "La Cordonnerie",
+"c": "Romans-Sur-Isère",
+"x": "smac",
+"s": [
+23,
+40
+],
+"m": []
+},
+{
+"n": "Le 106",
+"c": "Rouen",
+"x": "smac",
+"s": [
+23,
+26,
+33,
+36,
+37
+],
+"m": []
+},
+{
+"n": "Accor Arena (Bercy)",
+"c": "Paris Bercy Paris",
+"x": "arena",
+"s": [
+24,
+25,
+28,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "Paris La Défense Arena",
+"c": "Nanterre Paris",
+"x": "arena",
+"s": [
+24,
+25,
+28,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "Adidas Arena",
+"c": "Paris",
+"x": "arena",
+"s": [
+24,
+25,
+28,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "Dôme de Paris – Palais des Sports",
+"c": "Paris Paris Bercy POPB",
+"x": "arena",
+"s": [
+24,
+25,
+28,
+30,
+32,
+35
+],
+"m": []
+},
+{
+"n": "LDLC Arena",
+"c": "Décines-Charpieu Lyon",
+"x": "arena",
+"s": [
+23,
+36,
+40
+],
+"m": [],
+"k": 1
+},
+{
+"n": "Halle Tony Garnier",
+"c": "Lyon",
+"x": "arena",
+"s": [
+23,
+36,
+40
+],
+"m": [
+23,
+36,
+40
+],
+"k": 1
+},
+{
+"n": "Arkéa Arena",
+"c": "Floirac Bordeaux",
+"x": "arena",
+"s": [
+23,
+26,
+30,
+37,
+39
+],
+"m": []
+},
+{
+"n": "Sud de France Arena",
+"c": "Pérols Montpellier",
+"x": "arena",
+"s": [
+31,
+40
+],
+"m": []
+},
+{
+"n": "Arena du Pays d'Aix",
+"c": "Aix-en-Provence",
+"x": "arena",
+"s": [
+23,
+26,
+27,
+29,
+35,
+38
+],
+"m": []
+},
+{
+"n": "Palais Nikaïa",
+"c": "Nice",
+"x": "arena",
+"s": [
+22,
+23,
+25,
+27,
+30,
+39
+],
+"m": [],
+"k": 1
+},
+{
+"n": "Le Dôme",
+"c": "Marseille",
+"x": "arena",
+"s": [
+23,
+26,
+27,
+29,
+35,
+38
+],
+"m": []
+},
+{
+"n": "Brest Arena",
+"c": "Brest",
+"x": "arena",
+"s": [
+34,
+35,
+39
+],
+"m": [
+40
+],
+"k": 1
+},
+{
+"n": "Glaz Arena",
+"c": "Cesson-Sévigné Rennes",
+"x": "arena",
+"s": [
+21,
+24,
+36,
+40
+],
+"m": []
+},
+{
+"n": "Arena Loire",
+"c": "Trélazé Angers",
+"x": "arena",
+"s": [],
+"m": []
+},
+{
+"n": "Antarès",
+"c": "Le Mans",
+"x": "arena",
+"s": [
+26,
+27,
+35,
+36
+],
+"m": []
+},
+{
+"n": "Arena Futuroscope",
+"c": "Jaunay-Marigny Poitiers",
+"x": "arena",
+"s": [
+25,
+27,
+36,
+40
+],
+"m": [],
+"k": 1
+},
+{
+"n": "L'Axone",
+"c": "Montbéliard",
+"x": "arena",
+"s": [
+21,
+23,
+24,
+26,
+27,
+37
+],
+"m": []
+},
+{
+"n": "Kindarena",
+"c": "Rouen",
+"x": "arena",
+"s": [
+23,
+26,
+33,
+36,
+37
+],
+"m": []
+},
+{
+"n": "Rhénus Sport",
+"c": "Strasbourg",
+"x": "arena",
+"s": [
+21,
+22,
+23,
+24,
+25,
+26,
+27,
+28,
+29,
+30,
+33,
+34,
+35,
+36,
+37,
+39,
+40
+],
+"m": []
+},
+{
+"n": "Le Phare",
+"c": "Chambéry",
+"x": "arena",
+"s": [
+25,
+26,
+29,
+32,
+35,
+39
+],
+"m": []
+},
+{
+"n": "Ekinox",
+"c": "Bourg-en-Bresse",
+"x": "arena",
+"s": [
+21,
+24,
+28,
+39
+],
+"m": []
+},
+{
+"n": "Vendespace",
+"c": "Mouilleron-le-Captif Roche-sur-Yon Vendée",
+"x": "arena",
+"s": [
+23,
+29,
+32
+],
+"m": []
+},
+{
+"n": "CO'Met Arena",
+"c": "Orléans",
+"x": "arena",
+"s": [
+39
+],
+"m": [],
+"k": 1
+},
+{
+"n": "Reims Arena",
+"c": "Reims",
+"x": "arena",
+"s": [
+29,
+36,
+40
+],
+"m": []
+},
+{
+"n": "Summum",
+"c": "Grenoble",
+"x": "arena",
+"s": [
+21,
+22,
+23,
+25,
+28,
+37,
+40
+],
+"m": []
+},
+{
+"n": "Palais des Sports de Beaublanc",
+"c": "Limoges",
+"x": "arena",
+"s": [
+26,
+29,
+34
+],
+"m": []
+},
+{
+"n": "Dunkerque Arena (Stade de Flandres)",
+"c": "Dunkerque",
+"x": "arena",
+"s": [
+40
+],
+"m": []
+},
+{
+"n": "Millésium",
+"c": "Épernay",
+"x": "arena",
+"s": [
+29,
+36,
+40
+],
+"m": []
+},
+{
+"n": "Palais 12",
+"c": "Bruxelles P12",
+"x": "arena",
+"s": [
+29,
+32,
+35,
+40
+],
+"m": []
+},
+{
+"n": "Arena de Genève",
+"c": "Genève",
+"x": "arena",
+"s": [
+21,
+24,
+28,
+34,
+39
+],
+"m": []
+},
+{
+"n": "Lannion",
+"c": "Lannion",
+"x": "ville",
+"s": [
+34,
+35,
+39
+],
+"m": []
+}
+]
